@@ -19,7 +19,6 @@ In the library transcode settings, you can either use plugins or manually set ei
 
 You can stack plugins but this will increase the number of transcode/remux passes on a file. It's best to use/create a plugin which can do what you need all at once.
 
-See the plugins tab for plugins info on creating a plugin.
 In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. Here are some HandBrake preset examples:
 -e x264 -q 20 -B
 -Z "Very Fast 1080p30"
@@ -33,3 +32,7 @@ If you're having trouble with custom presets, it may be due to a known bug with 
 Regarding the transcode filter settings, these are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
 Quick health checks are done using HandBrake's --scan feature which checks file header for errors. Thorough health checks are done using FFmpeg to go through all frames in a video file.
 Watch out for the schedule settings. If scheduled blocks are ticked, and worker limits are set at the top of the 'Tdarr' tab, then workers will be fired up even if you keep closing them down. It's also important to note that workers won't process items for the respective library outside the selected time blocks.
+
+### Plugins
+
+See the plugins page here for in depth information on using and creating Tdarr plugins.
