@@ -18,6 +18,4 @@ Tdarr is a self hosted web-app with powerful capabilities for managing and autom
 * Supports Windows, MacOS, Linux & Docker
 * Unraid template included.
 
-Screenshots of Tdarr in action can be found [here](https://github.com/HaveAGitGat/Tdarr/wiki/Screenshots).
-
 
