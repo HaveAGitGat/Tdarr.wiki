@@ -14,5 +14,8 @@ such as Set top Boxes (Apple TV, Roku, Android, NVIDIA Shield), Smart TV's (such
 * Multi-Library support with custom settings for each
 * Configurable resource management through innovative 'workers' sliders
 * Extensible using the Tdarr plugin system
-* Works well in the 'arr' family of apps.  
+* Works well in the 'arr' family of apps.
+* Supports Windows, MacOS, Linux & Docker
+* Unraid template included.
 
+***(Note to add screenshots page)
