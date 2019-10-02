@@ -1,9 +1,16 @@
-Tdarr is designed to automatically manage transcoding and health checking of your media libraries. If you've used HBBatchBeast, a lot of the settings will look familiar.
-When you're first getting started, add a new library on the 'Libraries' tab and specify a source folder, select the container types you'd like to scan for and then click then click 'Scan (Fresh)'. This will do a fresh scan of the library and extract meta-data from files which fit your specified container settings. The data will then be saved in the database.
-Provide a base folder path and the folder browser will show subfolders which you can navigate to using the buttons.
+## Overview
 
-'Scan (Find new)' does 2 things - it removes files from the database which don't exist anymore, and adds newly detected files. Turn on 'Folder watch' to automate this process.
-All new files will be added to both the transcode queues and the health check queues. If you're not interested in using one or the other, then just make sure not to fire up any workers for that respective queue.
+Tdarr is designed to automatically manage transcoding and health checking of your media libraries. If you've used HBBatchBeast, a lot of the settings will look familiar.
+
+### Add a Library
+* Add a new library on the 'Libraries' tab and specify a source folder
+* Select the container types you'd like to scan for and then click then click 'Scan (Fresh)' button. This will do a fresh scan of the library and extract meta-data from files which fit your specified container settings. The data will then be saved in the database.
+* Provide a base folder path e.g. c:\ or \ and the folder browser will show subfolders available to navigate to using the buttons.
+
+### Scanning your Library
+* 'Scan (Find new)'.  This does 2 things - it removes files from the database which don't exist anymore, and adds newly detected files. Turn on 'Folder watch' to automate this process.
+* Alternatively do or 'Scan (Fresh).  This is the same as Find new, except it removes all data in the selected library and begins the scan again.
+All new files will now be added to both the transcode queues and the health check queues. If you're not interested in using one or the other, then just make sure not to fire up any workers for that respective queue.
 In the library transcode settings, you can either use plugins or manually set either video file or audio file transcode settings.
 You can stack plugins but this will increase the number of transcode/remux passes on a file. It's best to use/create a plugin which can do what you need all at once.
 
