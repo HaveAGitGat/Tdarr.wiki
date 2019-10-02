@@ -8,5 +8,12 @@ _Please note: This quick start assumes you've already installed the server appli
 1. Repeat for any additional libraries you might have
 
 ## Perform a health check
+1. Click the Libraries Tab
+1. Scroll down to the Health Check type between Transcode Decision Maker and Schedule
+1. Click the type of health check you want (Quick or Thorough)
+1. Repeat for each library
+1. Click the Tdarr Tab
+1. Slide the health check slider to be set to 1 or higher
+1. Watch the health check complete
 
 ## Perform an encode
