@@ -15,7 +15,9 @@ _Please Note: Both scanning options result in all new files being added to both 
 
 ### Transcoding
 
-In the library transcode settings, you can either use plugins or manually set either video file or audio file transcode settings.
+In the library transcode settings, you can either use plugins or manually set to transcode either video files or audio files.  
+* For in depth information on using and creating Tdarr plugins please see the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/Plugins)
+* For in depth information on HandBrake presets, please see the official documentation [here.](https://handbrake.fr/docs/en/latest/technical/official-presets.html)
 
 You can stack plugins but this will increase the number of transcode/remux passes on a file. It's best to use/create a plugin which can do what you need all at once.
 
@@ -25,14 +27,11 @@ In the manual settings, if using FFmpeg, you need to separate the input and outp
 -Z "Very Fast 480p30"
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
 
-You can find learn more about HandBrake presets here:
-https://handbrake.fr/docs/en/latest/technical/official-presets.html
+
 If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see this for a temporary solution: https://github.com/HandBrake/HandBrake/issues/2047
 
 Regarding the transcode filter settings, these are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
 Quick health checks are done using HandBrake's --scan feature which checks file header for errors. Thorough health checks are done using FFmpeg to go through all frames in a video file.
 Watch out for the schedule settings. If scheduled blocks are ticked, and worker limits are set at the top of the 'Tdarr' tab, then workers will be fired up even if you keep closing them down. It's also important to note that workers won't process items for the respective library outside the selected time blocks.
 
-### Plugins
 
-See the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/Plugins) for in depth information on using and creating Tdarr plugins.
