@@ -17,7 +17,7 @@ Tdarr is a self hosted web-app with powerful capabilities for managing and autom
 
 Screenshots of Tdarr in action can be found [here](https://github.com/HaveAGitGat/Tdarr/wiki/Screenshots).
 
-== Table of contents ==
+##### Table of contents
 # Tdarr Server Application
 ## Installation
 ### Windows
