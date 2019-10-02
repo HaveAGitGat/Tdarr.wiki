@@ -14,6 +14,14 @@ _Please note: This quick start assumes you've already installed the server appli
 1. Repeat for each library
 1. Click the Tdarr Tab
 1. Slide the health check slider to be set to 1 or higher
-1. Watch the health check complete
+1. Watch the health check(s) complete
 
 ## Perform an encode
+1. Click the Libraries tab
+1. Scroll down to the Transcode are on the page
+1. Turn on the Video Library Switch
+1. Set your settings to how you like
+1. Repeat for each library
+1. Click the Tdarr tab
+1. Slide the transcoder slider to be set to 1 or higher
+1. Watch the encode(s) complete 
