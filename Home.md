@@ -3,6 +3,7 @@ Welcome to the Tdarr wiki!  Feel free to contribute articles related to running 
 Tdarr is a self hosted web-app with powerful capabilities for managing and automating media library transcodes.  In other words, with Tdarr you can automate the mass conversion of media to formats compatible with your hardware and software or to automate your library to a more modern codec such as HEVC to save disk space.
 
 **Noteable features:**
+* Library Statistics Graphs covering items such as codecs, resolutions and health
 * Uses handbrake encoding profiles to keep it easy to learn and use
 * Customised scheduling features
 * Customised filtering
