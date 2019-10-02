@@ -1,1 +1,1 @@
-tt
+This project is open source.  That means you are freely able to contribute, copy or modify this code.  A fully copy of the code can be obtained from [here](https://github.com/HaveAGitGat/Tdarr).
