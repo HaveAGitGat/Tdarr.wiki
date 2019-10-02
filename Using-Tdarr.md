@@ -10,7 +10,8 @@ Tdarr is designed to automatically manage transcoding and health checking of you
 ### Scanning your Library
 * 'Scan (Find new)'.  This does 2 things - it removes files from the database which don't exist anymore, and adds newly detected files. Turn on 'Folder watch' to automate this process.
 * Alternatively do a 'Scan (Fresh).  This is the same as Find new, except it removes all data in the selected library and begins the scan again.
-_Note: Both scanning options result in all new files being added to both the transcode queues and the health check queues. If you're not interested in using one or the other, then just make sure not to fire up any workers for that respective queue._
+
+_Please Note: Both scanning options result in all new files being added to both the transcode queues and the health check queues. If you're not interested in using one or the other, then just make sure not to fire up any workers for that respective queue._
 
 In the library transcode settings, you can either use plugins or manually set either video file or audio file transcode settings.
 
