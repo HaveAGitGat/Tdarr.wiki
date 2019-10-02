@@ -19,16 +19,20 @@ In the library transcode settings, you can either use plugins or manually set to
 * For in depth information on using and creating Tdarr plugins please see the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/Plugins)
 * For in depth information on HandBrake presets, please see the official documentation [here.](https://handbrake.fr/docs/en/latest/technical/official-presets.html)
 
+#### Plugin Stacking
 You can stack plugins but this will increase the number of transcode/remux passes on a file. It's best to use/create a plugin which can do what you need all at once.
 
-In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. Here are some HandBrake preset examples:
+#### Manual transcoding with FFmpeg
+In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. 
+
+#### Transcoding with Handbrake presets
+Here are some HandBrake preset examples:
 -e x264 -q 20 -B
 -Z "Very Fast 1080p30"
 -Z "Very Fast 480p30"
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
 
-
-If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see this for a temporary solution: https://github.com/HandBrake/HandBrake/issues/2047
+_Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
 
 Regarding the transcode filter settings, these are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
 Quick health checks are done using HandBrake's --scan feature which checks file header for errors. Thorough health checks are done using FFmpeg to go through all frames in a video file.
