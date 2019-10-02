@@ -13,6 +13,8 @@ Tdarr is designed to automatically manage transcoding and health checking of you
 
 _Please Note: Both scanning options result in all new files being added to both the transcode queues and the health check queues. If you're not interested in using one or the other, then just make sure not to fire up any workers for that respective queue._
 
+### Transcoding
+
 In the library transcode settings, you can either use plugins or manually set either video file or audio file transcode settings.
 
 You can stack plugins but this will increase the number of transcode/remux passes on a file. It's best to use/create a plugin which can do what you need all at once.
