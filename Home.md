@@ -4,8 +4,6 @@ Tdarr is a self hosted web-app with powerful capabilities for managing and autom
 
 Tdarr is built to be modular and scalable so that it runs on a wide range of hardware.
 
-such as Set top Boxes (Apple TV, Roku, Android, NVIDIA Shield), Smart TV's (such as Samsung, LG, Sony, Panasonic) or software such as Apple iTunes, Plex, Kodi and Jellyfin.  Or simply automate 
-
 **Noteable features:**
 * Uses handbrake encoding profiles to keep it easy to learn and use
 * Customised scheduling features
