@@ -30,3 +30,20 @@ For unRAID please see the following screenshots for the MongoDB and Tdarr contai
 ![](https://camo.githubusercontent.com/9fc7d2cfe3b7e3edfe7a9585ac6f9ea394be84c5/68747470733a2f2f692e696d6775722e636f6d2f716e50395968492e706e67)
 
 ![](https://camo.githubusercontent.com/f43dd7661bcea11f09e8df5a29f1fd8dc4352e69/68747470733a2f2f692e696d6775722e636f6d2f3757465530414a2e706e67)
+
+## Windows
+
+    Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
+
+    Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
+
+    Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
+
+    Extract zip, open a cmd terminal in the root folder and run the following:
+
+    set MONGO_URL=mongodb://localhost:27017/Tdarr
+    set PORT=8265
+    set ROOT_URL=http://localhost/
+    node main.js
+
+Visit localhost:8265 in a web browser to use the application
