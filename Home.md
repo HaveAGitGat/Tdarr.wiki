@@ -20,7 +20,7 @@ Screenshots of Tdarr in action can be found [here](https://github.com/HaveAGitGa
 ## Table of contents
 ### [Quick Start](https://github.com/HaveAGitGat/Tdarr/wiki/Quick-Start)
 ### [Installation](https://github.com/HaveAGitGat/Tdarr/wiki/Installation)
-### Using Tdarr
+### [Using Tdarr](https://github.com/HaveAGitGat/Tdarr/wiki/Using-Tdarr)
 ### Source Code
 ### Contributors
 
