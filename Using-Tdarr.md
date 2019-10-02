@@ -35,4 +35,4 @@ Watch out for the schedule settings. If scheduled blocks are ticked, and worker 
 
 ### Plugins
 
-See the plugins page here for in depth information on using and creating Tdarr plugins.
+See the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/Plugins) for in depth information on using and creating Tdarr plugins.
