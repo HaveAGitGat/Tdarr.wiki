@@ -1,1 +1,29 @@
-dfdf
+## Docker
+INSTALLATION - (Docker/unRAID -- Easiest method):
+
+    Pull and run the MongoDB Docker container:
+
+     docker pull mongo
+     
+     docker run -p 27017-27019:27017-27019 \
+       -v data:/data/db \
+       mongo:latest
+
+    Pull the Tdarr Docker image:
+
+    docker pull haveagitgat/tdarr
+
+    Run the container (change the '8265' on the left to your preferred port and add required volumes)
+
+    docker run -ti --rm \
+     --net=host \
+     -v /media/mount/:/media \
+     -v /home/z/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
+     -p 8265:8265 \
+     -e "MONGO_URL=mongodb://localhost:27017/Tdarr" \
+      haveagitgat/tdarr
+
+Visit localhost:8265 in a web browser to use the application
+
+## Unraid
+For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
