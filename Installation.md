@@ -47,3 +47,29 @@ For unRAID please see the following screenshots for the MongoDB and Tdarr contai
     node main.js
 
 Visit localhost:8265 in a web browser to use the application
+
+## MacOS)
+
+    Install MongoDB and run as a service as taken from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
+
+     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+     brew tap mongodb/brew
+     brew install mongodb-community@4.2
+     brew services start mongodb-community@4.2
+
+    Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
+
+    Install HandBrakeCLI using the following command in a terminal:
+
+    brew install handbrake
+
+    Download the relevant Tdarr-macOS zip from https://github.com/HaveAGitGat/Tdarr/releases
+
+    Extract zip, open a terminal in the root folder and run the following:
+
+    export MONGO_URL=mongodb://localhost:27017/Tdarr
+    export PORT=8265 
+    export ROOT_URL=http://localhost/
+    node main.js
+
+Visit localhost:8265 in a web browser to use the application
