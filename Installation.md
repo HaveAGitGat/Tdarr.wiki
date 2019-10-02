@@ -1,5 +1,5 @@
 ## Docker
-INSTALLATION - (Docker/unRAID -- Easiest method):
+INSTALLATION - (Docker -- Easiest method):
 
     Pull and run the MongoDB Docker container:
 
