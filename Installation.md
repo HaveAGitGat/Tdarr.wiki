@@ -27,3 +27,5 @@ Visit localhost:8265 in a web browser to use the application
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
+![](https://camo.githubusercontent.com/9fc7d2cfe3b7e3edfe7a9585ac6f9ea394be84c5/68747470733a2f2f692e696d6775722e636f6d2f716e50395968492e706e67)
+
