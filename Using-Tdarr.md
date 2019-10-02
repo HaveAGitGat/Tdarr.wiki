@@ -34,8 +34,13 @@ Here are some HandBrake preset examples:
 
 _Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
 
-Regarding the transcode filter settings, these are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
+#### Transcode Filters
+These are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
+
+#### Health Checks
 Quick health checks are done using HandBrake's --scan feature which checks file header for errors. Thorough health checks are done using FFmpeg to go through all frames in a video file.
+
+#### Scheduling and Workers
 Watch out for the schedule settings. If scheduled blocks are ticked, and worker limits are set at the top of the 'Tdarr' tab, then workers will be fired up even if you keep closing them down. It's also important to note that workers won't process items for the respective library outside the selected time blocks.
 
 
