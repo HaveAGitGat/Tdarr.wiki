@@ -18,4 +18,4 @@ such as Set top Boxes (Apple TV, Roku, Android, NVIDIA Shield), Smart TV's (such
 * Supports Windows, MacOS, Linux & Docker
 * Unraid template included.
 
-***(Note to add screenshots page)
+Screenshots of Tdarr in action can be found [here](https://github.com/HaveAGitGat/Tdarr/wiki/Screenshots).
