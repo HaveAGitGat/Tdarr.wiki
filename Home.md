@@ -22,6 +22,6 @@ Screenshots of Tdarr in action can be found [here](https://github.com/HaveAGitGa
 ### [Installation](https://github.com/HaveAGitGat/Tdarr/wiki/Installation)
 ### [Using Tdarr](https://github.com/HaveAGitGat/Tdarr/wiki/Using-Tdarr)
 ### [Source Code](https://github.com/HaveAGitGat/Tdarr/wiki/Source-Code)
-### Contributors
+### [Contributors](https://github.com/HaveAGitGat/Tdarr/wiki/Contributors)
 
 
