@@ -23,9 +23,11 @@ In the manual settings, if using FFmpeg, you need to separate the input and outp
 -Z "Very Fast 1080p30"
 -Z "Very Fast 480p30"
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
+
 You can find learn more about HandBrake presets here:
 https://handbrake.fr/docs/en/latest/technical/official-presets.html
 If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see this for a temporary solution: https://github.com/HandBrake/HandBrake/issues/2047
+
 Regarding the transcode filter settings, these are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
 Quick health checks are done using HandBrake's --scan feature which checks file header for errors. Thorough health checks are done using FFmpeg to go through all frames in a video file.
 Watch out for the schedule settings. If scheduled blocks are ticked, and worker limits are set at the top of the 'Tdarr' tab, then workers will be fired up even if you keep closing them down. It's also important to note that workers won't process items for the respective library outside the selected time blocks.
