@@ -30,6 +30,7 @@ Here are some HandBrake preset examples:
 -e x264 -q 20 -B
 -Z "Very Fast 1080p30"
 -Z "Very Fast 480p30"
+Or alternatively, you can create your own and import it:
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
 
 _Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
