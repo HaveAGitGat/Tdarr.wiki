@@ -26,10 +26,11 @@ You can stack plugins but this will increase the number of transcode/remux passe
 In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. 
 
 #### Transcoding with Handbrake presets
-Here are some HandBrake preset examples:
--e x264 -q 20 -B
--Z "Very Fast 1080p30"
--Z "Very Fast 480p30"
+Here are some HandBrake preset examples ending with a complex example that will convert your library to hevc to save space, maximise quality and retain any chapters or audio and spanish or english subtitles.
+1: -e x264 -q 20 -B
+2: -Z "Very Fast 1080p30"
+3: -Z "Very Fast 480p30"
+4: --encoder x265 --encoder-preset medium --quality 23.0 --vfr --all-audio --aencoder copy --audio-lang-list und --audio-fallback ca_haac --rate auto --crop --auto-anamorphic --keep-display-aspect --all-subtitles --subtitle-lang-list eng,spa --comb-detect --decomb=default
 
 Alternatively, you can create your own and import it (Don't forget the -Z at the end along with the preset name which can be found by searching for 'name' within the json file):
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
