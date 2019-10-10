@@ -25,6 +25,8 @@ You can stack plugins but this will increase the number of transcode/remux passe
 #### Manual transcoding with FFmpeg
 In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. 
 
+_User contributed examples on how to transcode using custom configuration, are available on the FFmpeg manual transcoding page._
+
 #### Transcoding with Handbrake presets
 Here are some HandBrake preset examples:
 1. -e x264 -q 20 -B
@@ -37,7 +39,7 @@ Alternatively, you can create your own and import it, (Don't forget the -Z at th
 _Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
 
 #### Transcoding with handbrake manual configuration
-Examples on how to transcode using custom configuration, entered directly into Tdarr, please see the [Handbrake Manual Encoding Examples](https://github.com/HaveAGitGat/Tdarr/wiki/8-Handbrake-Manual-Encoding-Examples) page.
+User contributed examples on how to transcode using custom configuration, are available on the [Handbrake Manual Encoding Examples](https://github.com/HaveAGitGat/Tdarr/wiki/8-Handbrake-Manual-Encoding-Examples) page.
 
 #### Transcode Filters
 These are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
