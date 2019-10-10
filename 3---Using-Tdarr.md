@@ -26,16 +26,20 @@ You can stack plugins but this will increase the number of transcode/remux passe
 In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. 
 
 #### Transcoding with Handbrake presets
-Here are some HandBrake preset examples ending with a complex example that will convert your library to hevc to save space, maximise quality and retain any chapters or audio and spanish or english subtitles.
+Here are some HandBrake preset examples:
 1. -e x264 -q 20 -B
 1. -Z "Very Fast 1080p30"
 1. -Z "Very Fast 480p30"
-1. --encoder x265 --encoder-preset medium --quality 23.0 --vfr --all-audio --aencoder copy --audio-lang-list und --audio-fallback ca_haac --rate auto --crop --auto-anamorphic --keep-display-aspect --all-subtitles --subtitle-lang-list eng,spa --comb-detect --decomb=default
 
-Alternatively, you can create your own and import it (Don't forget the -Z at the end along with the preset name which can be found by searching for 'name' within the json file):
+Alternatively, you can create your own and import it, (Don't forget the -Z at the end along with the preset name which can be found by searching for 'name' within the json file):
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
 
 _Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
+
+#### Transcoding with handbrake manual configuration
+A complex example that will convert your library to hevc to save space, maximise quality and retain any chapters or audio and spanish or english subtitles.
+
+1. --encoder x265 --encoder-preset medium --quality 23.0 --vfr --all-audio --aencoder copy --audio-lang-list und --audio-fallback ca_haac --rate auto --crop --auto-anamorphic --keep-display-aspect --all-subtitles --subtitle-lang-list eng,spa --comb-detect --decomb=default
 
 #### Transcode Filters
 These are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
