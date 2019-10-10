@@ -25,6 +25,28 @@ INSTALLATION - (Docker -- Easiest method):
 
 Visit localhost:8265 in a web browser to use the application
 
+Docker Compose
+
+     mongo:
+        image: mongo:latest
+        container_name: "mongo"
+        hostname: mongo
+        ports:
+         -  27017-27019:27017-27019    
+        environment:
+          - MONGO_DATA_DIR=/data/db
+
+      tdarr:
+        image: haveagitgat/tdarr
+        container_name: tdarr
+        ports:
+          -  8265:8265
+        environment:
+        - "MONGO_URL=mongodb://localhost:27017/Tdarr"
+        volumes:
+          - ${DOCKERCONFDIR}/tdarr/data:/TdarrData
+          - /mnt/storage:/home/Tdarr/storage
+
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
 ![](https://camo.githubusercontent.com/9fc7d2cfe3b7e3edfe7a9585ac6f9ea394be84c5/68747470733a2f2f692e696d6775722e636f6d2f716e50395968492e706e67)
