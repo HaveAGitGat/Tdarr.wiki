@@ -44,7 +44,7 @@ Docker Compose
         environment:
         - "MONGO_URL=mongodb://localhost:27017/Tdarr"
         volumes:
-          - ${DOCKERCONFDIR}/tdarr/data:/TdarrData
+          - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
           - /mnt/storage:/home/Tdarr/storage
 
 ## Unraid
