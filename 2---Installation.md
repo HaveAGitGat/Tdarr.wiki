@@ -32,7 +32,7 @@ tdarr:
                 
 Visit localhost:8265 in a web browser to use the application
 
-Docker Compose
+Docker Compose Example
 
      mongo:
         image: mongo:latest
@@ -56,23 +56,45 @@ Docker Compose
 
  
 
-tdarr_aio:
+ tdarr_aio:
  
  1. Pull the Tdarr Docker image:
 
         docker pull haveagitgat/tdarr_aio
+        
+2. Create a TdarrData docker volume (recommended) else skip this step and replace 'TdarrData' in the step below with any folder on your host machine where you want the MongoDB data to be kept.
+
+        docker volume create TdarrData
   
-2. Run the container (change the '8265' on the left to your preferred port and add required volumes)
+3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
          
          docker run -ti --rm \
         -v /media:/home/Tdarr/Media \
  	      -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
         -p 8265:8265 \
-        -v TdarrData:/var/lib/mongodb/ \
+        -v TdarrData:/var/lib/mongodb/data \
         -v /etc/localtime:/etc/localtime:ro \
         haveagitgat/tdarr_aio
 
 
+Docker Compose Example
+
+  tdarr_aio:
+    image: haveagitgat/tdarr_aio
+    container_name: tdarr_aio
+    ports:
+      -  8265:8265
+    environment:
+      - TZ=${TZ}
+      - PUID=${PUID}
+      - PGID=${PGID}
+    volumes:
+      - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
+      - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb/data
+      - /mnt/storage:/home/Tdarr/storage
+      - /mnt/10hdd/cache:/home/Tdarr/cache
+      - /mnt/10hdd/media:/home/Tdarr/mymedia
+      - /etc/localtime:/etc/localtime:ro
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
