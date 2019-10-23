@@ -1,28 +1,35 @@
 ## Docker
 INSTALLATION - (Docker -- Easiest method):
 
-    Pull and run the MongoDB Docker container:
+There are 2 Docker containers:
 
-     docker pull mongo
-     
-     docker run -p 27017-27019:27017-27019 \
-       -v data:/data/db \
-       mongo:latest
+    tdarr - Alpine image with MongoDB separate (same as before)
+    tdarr_aio - all-in-one Ubuntu image with MongoDB inside + hardware transcoding in future
 
-    Pull the Tdarr Docker image:
+tdarr:
+1. Pull and run the MongoDB Docker container:
 
-    docker pull haveagitgat/tdarr
+        docker pull mongo
+        
+        docker run -p 27017-27019:27017-27019 \
+          -v data:/data/db \
+          mongo:latest
 
-    Run the container (change the '8265' on the left to your preferred port and add required volumes)
+2. Pull the Tdarr Docker image:
 
-    docker run -ti --rm \
-     --net=host \
-     -v /media/mount/:/media \
-     -v /home/z/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
-     -p 8265:8265 \
-     -e "MONGO_URL=mongodb://localhost:27017/Tdarr" \
-      haveagitgat/tdarr
+       docker pull haveagitgat/tdarr
+  
+3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
 
+       docker run -ti --rm \
+        --net=host \
+        -v /media:/home/Tdarr/Media \
+        -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
+        -p 8265:8265 \
+        -e "MONGO_URL=mongodb://localhost:27017/Tdarr" \
+        -v /etc/localtime:/etc/localtime:ro \
+         haveagitgat/tdarr
+                
 Visit localhost:8265 in a web browser to use the application
 
 Docker Compose
@@ -46,6 +53,26 @@ Docker Compose
         volumes:
           - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
           - /mnt/storage:/home/Tdarr/storage
+
+ 
+
+tdarr_aio:
+ 
+ 1. Pull the Tdarr Docker image:
+
+        docker pull haveagitgat/tdarr_aio
+  
+2. Run the container (change the '8265' on the left to your preferred port and add required volumes)
+         
+         docker run -ti --rm \
+        -v /media:/home/Tdarr/Media \
+ 	      -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
+        -p 8265:8265 \
+        -v TdarrData:/var/lib/mongodb/ \
+        -v /etc/localtime:/etc/localtime:ro \
+        haveagitgat/tdarr_aio
+
+
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
