@@ -79,22 +79,22 @@ Docker Compose Example
 
 Docker Compose Example
 
-  tdarr_aio:
-    image: haveagitgat/tdarr_aio
-    container_name: tdarr_aio
-    ports:
-      -  8265:8265
-    environment:
-      - TZ=${TZ}
-      - PUID=${PUID}
-      - PGID=${PGID}
-    volumes:
-      - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
-      - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb
-      - /mnt/storage:/home/Tdarr/storage
-      - /mnt/10hdd/cache:/home/Tdarr/cache
-      - /mnt/10hdd/media:/home/Tdarr/mymedia
-      - /etc/localtime:/etc/localtime:ro
+      tdarr_aio:
+        image: haveagitgat/tdarr_aio
+        container_name: tdarr_aio
+        ports:
+          -  8265:8265
+        environment:
+          - TZ=${TZ}
+          - PUID=${PUID}
+          - PGID=${PGID}
+        volumes:
+          - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
+          - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb
+          - /mnt/storage:/home/Tdarr/storage
+          - /mnt/10hdd/cache:/home/Tdarr/cache
+          - /mnt/10hdd/media:/home/Tdarr/mymedia
+          - /etc/localtime:/etc/localtime:ro
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
