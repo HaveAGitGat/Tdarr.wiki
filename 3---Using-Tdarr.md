@@ -39,7 +39,7 @@ Alternatively, you can create your own and import it, (Don't forget the -Z at th
 _Please note: If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see [this](https://github.com/HandBrake/HandBrake/issues/2047) for a temporary solution._
 
 #### Transcoding with handbrake manual configuration
-User contributed examples on how to transcode using custom configuration, are available on the [Handbrake Manual Encoding Examples](https://github.com/HaveAGitGat/Tdarr/wiki/8-Handbrake-Manual-Encoding-Examples) page.
+User contributed examples on how to transcode using custom configuration, are available on the [Handbrake Manual Encoding Examples](https://github.com/HaveAGitGat/Tdarr/wiki/8-Handbrake-Manual-Encoding-Examples) page.  Please help support this application by submitting your favourite profiles on the wiki.
 
 #### Transcode Filters
 These are applied when the items are being processed in the transcode queue. If files do not meet the transcode requirements then they will be passed.
