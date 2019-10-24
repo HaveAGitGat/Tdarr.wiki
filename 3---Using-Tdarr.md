@@ -4,7 +4,7 @@ Tdarr is designed to automatically manage transcoding and health checking of you
 
 ### Add a Library
 * Add a new library on the 'Libraries' tab and specify a source folder
-* Select the container types you'd like to scan for and then click then click 'Scan (Fresh)' button. This will do a fresh scan of the library and extract meta-data from files which fit your specified container settings. The data will then be saved in the database.
+* Select the container types you'd like to scan for and then click the 'Scan (Fresh)' button. This will do a fresh scan of the library and extract meta-data from files which fit your specified container settings. The data will then be saved in the database.
 * Provide a base folder path e.g. C:\ or \ and the folder browser will show subfolders available to navigate to using the buttons.
 
 ### Scanning your Library
