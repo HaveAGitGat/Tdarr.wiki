@@ -25,7 +25,7 @@ You can stack plugins but this will increase the number of transcode/remux passe
 #### Manual transcoding with FFmpeg
 In the manual settings, if using FFmpeg, you need to separate the input and output parameters with a comma. Such as: '-r 1,-r 24'. 
 
-_User contributed examples on how to transcode using custom configuration, are available on the [FFmpeg manual transcoding page](https://github.com/HaveAGitGat/Tdarr/wiki/9-FFmpeg-manual-encoding-examples)._
+_User contributed examples on how to transcode using custom configuration, are available on the [FFmpeg manual transcoding page](https://github.com/HaveAGitGat/Tdarr/wiki/9-FFmpeg-manual-encoding-examples)._  Please help support this application by submitting your favourite profiles on the wiki.
 
 #### Transcoding with Handbrake presets
 Here are some HandBrake preset examples:
