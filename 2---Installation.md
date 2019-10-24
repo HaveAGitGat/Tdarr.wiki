@@ -72,7 +72,7 @@ Docker Compose Example
         -v /media:/home/Tdarr/Media \
  	      -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
         -p 8265:8265 \
-        -v TdarrData:/var/lib/mongodb/data \
+        -v TdarrData:/var/lib/mongodb \
         -v /etc/localtime:/etc/localtime:ro \
         haveagitgat/tdarr_aio
 
@@ -90,7 +90,7 @@ Docker Compose Example
       - PGID=${PGID}
     volumes:
       - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
-      - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb/data
+      - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb
       - /mnt/storage:/home/Tdarr/storage
       - /mnt/10hdd/cache:/home/Tdarr/cache
       - /mnt/10hdd/media:/home/Tdarr/mymedia
