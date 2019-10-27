@@ -32,6 +32,7 @@ Here are some HandBrake preset examples:
 1. -e x264 -q 20 -B
 1. -Z "Very Fast 1080p30"
 1. -Z "Very Fast 480p30"
+1. -Z "Very Fast 480p30" nvenc_h265 (uses hardware encoding - must be using aio container)
 
 Alternatively, you can create your own and import it, (Don't forget the -Z at the end along with the preset name which can be found by searching for 'name' within the json file):
 --preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"
