@@ -52,7 +52,7 @@ Docker Compose Example
         - "MONGO_URL=mongodb://localhost:27017/Tdarr"
         volumes:
           - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
-          - /your/media/folder:/home/Tdarr/storage
+          - /your/media/folder:/home/Tdarr/media
           - /your/transcodecache/folder:/home/Tdarr/cache
 
  
@@ -92,7 +92,7 @@ Docker Compose Example
         volumes:
           - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
           - /your/tdarr/db/folder:/var/lib/mongodb
-          - /your/media/folder:/home/Tdarr/storage
+          - /your/media/folder:/home/Tdarr/media
           - /your/transcodecache/folder:/home/Tdarr/cache
           - /etc/localtime:/etc/localtime:ro
 
