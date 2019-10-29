@@ -51,8 +51,9 @@ Docker Compose Example
         environment:
         - "MONGO_URL=mongodb://localhost:27017/Tdarr"
         volumes:
-          - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
-          - /mnt/storage:/home/Tdarr/storage
+          - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
+          - /your/media/folder:/home/Tdarr/storage
+          - /your/transcodecache/folder:/home/Tdarr/cache
 
  
 
@@ -85,15 +86,14 @@ Docker Compose Example
         ports:
           -  8265:8265
         environment:
-          - TZ=${TZ}
-          - PUID=${PUID}
-          - PGID=${PGID}
+          - TZ=Europe/London
+          - PUID=99
+          - PGID=100
         volumes:
-          - ${DOCKERCONFDIR}/tdarr/data:/home/Tdarr/Documents/Tdarr
-          - ${DOCKERCONFDIR}/tdarr/mongodb:/var/lib/mongodb
-          - /mnt/storage:/home/Tdarr/storage
-          - /mnt/10hdd/cache:/home/Tdarr/cache
-          - /mnt/10hdd/media:/home/Tdarr/mymedia
+          - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
+          - /your/tdarr/db/folder:/var/lib/mongodb
+          - /your/media/folder:/home/Tdarr/storage
+          - /your/transcodecache/folder:/home/Tdarr/cache
           - /etc/localtime:/etc/localtime:ro
 
 ## Unraid
