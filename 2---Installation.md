@@ -31,6 +31,7 @@ tdarr:
          haveagitgat/tdarr
 
 Optional env variables:
+
        -e "BASE=/URL_base_path"
        -e "DATA=/tdarr_documents_folder_inside_container"
                 
@@ -82,6 +83,7 @@ Docker Compose Example
         haveagitgat/tdarr_aio
 
 Optional env variables:
+
        -e "BASE=/URL_base_path"
        -e "DATA=/tdarr_documents_folder_inside_container"
 
