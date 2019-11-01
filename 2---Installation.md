@@ -3,7 +3,7 @@ INSTALLATION - (Docker -- Easiest method):
 
 There are 2 Docker containers:
 
-    tdarr - Alpine image with MongoDB separate (same as before)
+    tdarr - Alpine image with MongoDB needed separately (same as before)
     tdarr_aio - all-in-one Ubuntu image with MongoDB inside + hardware transcoding.
 
 tdarr:
