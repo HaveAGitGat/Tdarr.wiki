@@ -29,6 +29,10 @@ tdarr:
         -e "MONGO_URL=mongodb://localhost:27017/Tdarr" \
         -v /etc/localtime:/etc/localtime:ro \
          haveagitgat/tdarr
+
+Optional env variables:
+       -e "BASE=/URL_base_path"
+       -e "DATA=/tdarr_documents_folder_inside_container"
                 
 Visit localhost:8265 in a web browser to use the application
 
@@ -76,6 +80,10 @@ Docker Compose Example
         -v TdarrData:/var/lib/mongodb \
         -v /etc/localtime:/etc/localtime:ro \
         haveagitgat/tdarr_aio
+
+Optional env variables:
+       -e "BASE=/URL_base_path"
+       -e "DATA=/tdarr_documents_folder_inside_container"
 
 
 Docker Compose Example
