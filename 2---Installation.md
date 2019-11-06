@@ -15,9 +15,9 @@ There are 2 Docker containers:
 
         docker pull haveagitgat/tdarr_aio
         
-2. Create a TdarrData docker volume (recommended) else skip this step and replace 'TdarrData' in the step below with any folder on your host machine where you want the MongoDB data to be kept.
+2. Create a TdarrDB docker volume (recommended) else skip this step and replace 'TdarrDB' in the step below with any folder on your host machine where you want the MongoDB data to be kept.
 
-        docker volume create TdarrData
+        docker volume create TdarrDB
   
 3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
          
@@ -25,7 +25,7 @@ There are 2 Docker containers:
         -v /media:/home/Tdarr/Media \
  	      -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
         -p 8265:8265 \
-        -v TdarrData:/var/lib/mongodb \
+        -v TdarrDB:/var/lib/mongodb \
         -v /etc/localtime:/etc/localtime:ro \
         haveagitgat/tdarr_aio
 
