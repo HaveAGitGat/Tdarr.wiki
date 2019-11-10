@@ -111,6 +111,11 @@ For unRAID please see the following screenshots for the MongoDB and Tdarr contai
 
 ![](https://camo.githubusercontent.com/f43dd7661bcea11f09e8df5a29f1fd8dc4352e69/68747470733a2f2f692e696d6775722e636f6d2f3757465530414a2e706e67)
 
+Enabling hardware transcoding/nvenc with tdarr_aio:
+
+![](https://coding.fribbtastic.net/wp-content/uploads/2019/11/unRAIDSettings-1.png)
+
+
 ## Windows
 
     Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
