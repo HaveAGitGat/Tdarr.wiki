@@ -1,0 +1,1 @@
+For changelogs, please go to https://github.com/HaveAGitGat/Tdarr/releases
