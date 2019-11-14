@@ -1,8 +1,8 @@
-@HaveAGitGat
-@jono
-@Drawmonster
-@GlibN
-@Roxedus
-@LordShaaver
-@Marshalleq
-@Tharic
+* @HaveAGitGat
+* @jono
+* @Drawmonster
+* @GlibN
+* @Roxedus
+* @LordShaaver
+* @Marshalleq
+* @Tharic
