@@ -10,13 +10,13 @@ Tdarr is a self hosted web-app with powerful capabilities for managing and autom
 * Customised filtering
 * Automated media Health check
 * Multi-Library support with custom settings for each
-* Library Load Balancing
+* Library Load Balancing / Prioritisation
 * Extensive metadata search
 * Configurable resource management through innovative 'workers' sliders
 * Extensible using the Tdarr plugin system
-* Works well in the 'arr' family of apps.
-* Modular and scalable so that it runs on a wide range of hardware and can be extensively customised.
+* Works well in the 'arr' family of apps
+* Modular and scalable so that it runs on a wide range of hardware and can be extensively customised
 * Supports Windows, MacOS, Linux & Docker
-* Unraid template included.
+* Unraid template included
 
 
