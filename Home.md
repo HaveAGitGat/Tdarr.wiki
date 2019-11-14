@@ -5,6 +5,7 @@ Tdarr is a self hosted web-app with powerful capabilities for managing and autom
 **Noteable features:**
 * Library statistic graphs covering items such as codecs, resolutions and health
 * Uses handbrake encoding profiles to keep it easy to learn and use
+* Parallel Hardware encoding (e.g. GPU and Plex Server)
 * Customised scheduling features
 * Customised filtering
 * Automated media Health check
