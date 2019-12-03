@@ -159,6 +159,8 @@ Visit localhost:8265 in a web browser to use the application
 
 Visit localhost:8265 in a web browser to use the application
 
+(You may also need to install Git)
+
 ## Linux
 
     Install MongoDB and run as a service
