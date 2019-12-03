@@ -18,12 +18,12 @@ There are 2 Docker containers:
   
 3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
          
-         docker run -ti --rm \
-        -v /media:/home/Tdarr/Media \
- 	      -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
-        -p 8265:8265 \
-        -v TdarrDB:/var/lib/mongodb \
-        -v /etc/localtime:/etc/localtime:ro \
+         docker run -ti --rm ^
+        -v /media:/home/Tdarr/Media ^
+ 	    -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr ^
+        -p 8265:8265 ^
+        -v TdarrDB:/var/lib/mongodb ^
+        -v /etc/localtime:/etc/localtime:ro ^
         haveagitgat/tdarr_aio
 
 Optional env variables:
