@@ -189,10 +189,14 @@ Visit localhost:8265 in a web browser to use the application
 
 
 
+
+
+
+
 Setting base path:
 
 Add the docker variable ROOT_URL
-    -e 'ROOT_URL'='http://localhost/tdarr'
+    `-e 'ROOT_URL'='http://localhost/tdarr'`
 
 Example proxy pass in nginx config:
-    proxy_pass http://192.168.1.50:8265/tdarr/;
+    `proxy_pass http://192.168.1.50:8265/tdarr/;`
