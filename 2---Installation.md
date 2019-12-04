@@ -193,7 +193,11 @@ Visit localhost:8265 in a web browser to use the application
 
 
 
-Setting base path:
+Setting Base URL:
+
+Change Options tab Base URL:
+
+`/tdarr`
 
 Add the docker variable ROOT_URL
 
