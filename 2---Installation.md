@@ -135,6 +135,8 @@ Enabling hardware transcoding/nvenc with tdarr_aio:
 
 Visit localhost:8265 in a web browser to use the application
 
+(You may also need to install Git)
+
 ## MacOS)
 
     Install MongoDB and run as a service as taken from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
