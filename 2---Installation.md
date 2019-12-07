@@ -126,7 +126,7 @@ Enabling hardware transcoding/nvenc with tdarr_aio:
 
     Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-    Extract zip, open a cmd terminal in the root folder and run the following:
+    Extract zip, open an ADMINISTRATOR cmd terminal in the root folder and run the following:
 
     set MONGO_URL=mongodb://localhost:27017/Tdarr
     set PORT=8265
