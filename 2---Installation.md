@@ -166,7 +166,10 @@ Visit localhost:8265 in a web browser to use the application
 (You may also need to install Git)
 
 ## Linux
+### Detailed instructions for **Debian 10 (buster)** are here : https://github.com/HaveAGitGat/Tdarr/issues/95#issuecomment-562949868
 
+
+### Linux (general)
 `    Install MongoDB and run as a service`
 
     `sudo apt install -y mongodb-server `
