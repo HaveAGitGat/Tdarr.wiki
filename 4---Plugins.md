@@ -297,3 +297,5 @@ For local plugins: Add them to 'User\Documents\Tdarr\Plugins\Local'. In Tdarr, s
    processingStatus: false,
    video_codec_name: 'h264',
    video_resolution: '720p' }
+
+Please see https://github.com/HaveAGitGat/Tdarr_Plugins for more info.
