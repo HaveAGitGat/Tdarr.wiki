@@ -11,7 +11,7 @@ Steps for creating a community or local plugin.
 
 https://github.com/HaveAGitGat/Tdarr_Plugin_nc7x_Example
 
-> 2.Determine an id for your plugin. Every id must start with 'Tdarr_Plugin_xxxx' where xxxx is a random mini id containing the following: Numeric digits (0-9) Uppercase letters (A-Z) Lowercase letters (a-z)
+2.Determine an id for your plugin. Every id must start with 'Tdarr_Plugin_xxxx' where xxxx is a random mini id containing the following: Numeric digits (0-9) Uppercase letters (A-Z) Lowercase letters (a-z)
 
 The rest of the plugin id can be whatever you like. See the plugins folder for examples: https://github.com/HaveAGitGat/Tdarr_Plugins/tree/master/Community
 
