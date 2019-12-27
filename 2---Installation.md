@@ -115,6 +115,11 @@ For unRAID please see the following screenshots for the MongoDB and Tdarr contai
 
 Enabling hardware transcoding/nvenc with tdarr_aio:
 
+Specifically the following three variables are required in your docker config:
+1 Extra Parameters = --runtime=nvidia
+2 NVIDIA_VISIBLE_DEVICES = GPU-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+3 NVIDIA_DRIVER_CAPABILITIES = all
+
 ![](https://coding.fribbtastic.net/wp-content/uploads/2019/11/unRAIDSettings-1.png)
 
 
