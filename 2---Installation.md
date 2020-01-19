@@ -29,6 +29,8 @@ There are 2 Docker containers:
 
 (On Docker for Windows replace lines ending with '\' with '^')
 
+-ti : interactive terminal
+
 Optional env variables:
 
        -e "DATA=/tdarr_documents_folder_inside_container"
