@@ -127,13 +127,13 @@ Specifically the following three variables are required in your docker config:
 
 ## Windows
 
-    Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
+Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
 
-    Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
+Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
 
-    Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
+Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-    Extract zip, open an ADMINISTRATOR cmd terminal in the root folder and run the following:
+Extract zip, open an ADMINISTRATOR cmd terminal in the root folder and run the following:
 
     set MONGO_URL=mongodb://localhost:27017/Tdarr
     set PORT=8265
