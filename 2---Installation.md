@@ -146,22 +146,22 @@ Visit localhost:8265 in a web browser to use the application
 
 ## MacOS)
 
-    Install MongoDB and run as a service as taken from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
+Install MongoDB and run as a service as taken from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
 
      /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
      brew tap mongodb/brew
      brew install mongodb-community@4.2
      brew services start mongodb-community@4.2
 
-    Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
+Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
 
-    Install HandBrakeCLI using the following command in a terminal:
+Install HandBrakeCLI using the following command in a terminal:
 
     brew install handbrake
 
-    Download the relevant Tdarr-macOS zip from https://github.com/HaveAGitGat/Tdarr/releases
+Download the relevant Tdarr-macOS zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-    Extract zip, open a terminal in the root folder and run the following:
+Extract zip, open a terminal in the root folder and run the following:
 
     export MONGO_URL=mongodb://localhost:27017/Tdarr
     export PORT=8265 
@@ -177,24 +177,24 @@ Visit localhost:8265 in a web browser to use the application
 
 
 ### Linux (general)
-`    Install MongoDB and run as a service`
+Install MongoDB and run as a service
 
-    `sudo apt install -y mongodb-server `
-    `sudo service mongodb start`
+    sudo apt install -y mongodb-server 
+    sudo service mongodb start
 
-    `Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/`
+Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
 
-    `Install HandBrakeCLI using the following 3 commands in a terminal:`
+Install HandBrakeCLI using the following 3 commands in a terminal:
 
-      `sudo add-apt-repository ppa:stebbins/handbrake-releases`
-      `sudo apt-get update`
-      `sudo apt-get install handbrake-cli handbrake-gtk`
+      sudo add-apt-repository ppa:stebbins/handbrake-releases
+      sudo apt-get update
+      sudo apt-get install handbrake-cli handbrake-gtk
 
-    `Download the relevant Tdarr-Linux zip from https://github.com/HaveAGitGat/Tdarr/releases`
+Download the relevant Tdarr-Linux zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-    `Extract zip, open a terminal in the root folder and run the following:`
+Extract zip, open a terminal in the root folder and run the following:
 
-     `MONGO_URL=mongodb://localhost:27017/Tdarr PORT=8265 ROOT_URL=http://localhost/ node main.js`
+     MONGO_URL=mongodb://localhost:27017/Tdarr PORT=8265 ROOT_URL=http://localhost/ node main.js
 
 Visit localhost:8265 in a web browser to use the application
 
