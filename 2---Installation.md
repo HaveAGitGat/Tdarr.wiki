@@ -132,7 +132,7 @@ Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
 
 Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-Extract zip, open an ADMINISTRATOR cmd terminal in the root folder and run the following:
+Extract zip, open an ADMINISTRATOR cmd terminal in the 'bundle' folder and run the following:
 
     set MONGO_URL=mongodb://localhost:27017/Tdarr
     set PORT=8265
@@ -160,7 +160,7 @@ Install HandBrakeCLI using the following command in a terminal:
 
 Download the relevant Tdarr-macOS zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-Extract zip, open a terminal in the root folder and run the following:
+Extract zip, open a terminal in the 'bundle' folder and run the following:
 
     export MONGO_URL=mongodb://localhost:27017/Tdarr
     export PORT=8265 
@@ -191,7 +191,7 @@ Install HandBrakeCLI using the following 3 commands in a terminal:
 
 Download the relevant Tdarr-Linux zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-Extract zip, open a terminal in the root folder and run the following:
+Extract zip, open a terminal in the 'bundle' folder and run the following:
 
      MONGO_URL=mongodb://localhost:27017/Tdarr PORT=8265 ROOT_URL=http://localhost/ node main.js
 
