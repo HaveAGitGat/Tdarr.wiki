@@ -160,7 +160,10 @@ Install HandBrakeCLI using the following command in a terminal:
 
 Download the relevant Tdarr-macOS zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-Extract zip, open a terminal in the 'bundle' folder and run the following:
+Extract zip, navigate to 'Tdarr\bundle\programs\server', open a terminal and run 'npm install'.
+
+
+Then open a terminal in the 'bundle' folder and run the following:
 
     export MONGO_URL=mongodb://localhost:27017/Tdarr
     export PORT=8265 
