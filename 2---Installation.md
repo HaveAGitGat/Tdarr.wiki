@@ -27,7 +27,7 @@ There are 2 Docker containers:
         haveagitgat/tdarr_aio
 
 
-(On Docker for Windows replace lines ending with '\' with '^')
+(On Docker for Windows replace lines ending with '\\' with '^')
 
 -ti : interactive terminal
 
