@@ -29,3 +29,24 @@ So now when you're using Tdarr, in the source folder if you put the following:
 https://imgur.com/a/WJkmFCV
 
 It will point to the files in C:\Movies
+
+The following line relates to where Tdarr stores various files such as plugins, backups and samples:
+
+-v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
+
+Change the left side only. For example:
+
+-v C:\Users\User\Documents\Tdarr:/home/Tdarr/Documents/Tdarr \
+
+The following line relates to where the database is stored:
+
+-v TdarrDB:/var/lib/mongodb \
+
+Change the left side only, for example:
+
+-v C:\Users\User\Documents\TdarrDB:/var/lib/mongodb \
+
+If on Windows you can remove the following line:
+
+-v /etc/localtime:/etc/localtime:ro \
+
