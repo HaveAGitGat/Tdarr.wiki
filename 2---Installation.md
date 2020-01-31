@@ -17,6 +17,8 @@ There are 2 Docker containers:
         docker volume create TdarrDB
   
 3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
+
+Linux/macOS:
          
          docker run -ti \
         -v /media:/home/Tdarr/Media \
@@ -24,6 +26,16 @@ There are 2 Docker containers:
         -p 8265:8265 \
         -v TdarrDB:/var/lib/mongodb \
         -v /etc/localtime:/etc/localtime:ro \
+        haveagitgat/tdarr_aio
+
+Windows:
+
+         docker run -ti ^
+        -v /media:/home/Tdarr/Media ^
+ 	-v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr ^
+        -p 8265:8265 ^
+        -v TdarrDB:/var/lib/mongodb ^
+        -v /etc/localtime:/etc/localtime:ro ^
         haveagitgat/tdarr_aio
 
 
