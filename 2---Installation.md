@@ -35,7 +35,6 @@ Windows:
  	     -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr ^
         -p 8265:8265 ^
         -v TdarrDB:/var/lib/mongodb ^
-        -v /etc/localtime:/etc/localtime:ro ^
         haveagitgat/tdarr_aio
 
 -ti : interactive terminal
