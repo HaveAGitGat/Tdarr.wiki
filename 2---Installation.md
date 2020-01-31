@@ -38,9 +38,6 @@ Windows:
         -v /etc/localtime:/etc/localtime:ro ^
         haveagitgat/tdarr_aio
 
-
-(On Docker for Windows replace lines ending with '\\' with '^')
-
 -ti : interactive terminal
 
 Optional env variables:
