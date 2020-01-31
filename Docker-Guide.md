@@ -26,7 +26,7 @@ For example:
 
 
 So now when you're using Tdarr, in the source folder if you put the following:
-https://imgur.com/a/WJkmFCV
+![source](https://imgur.com/a/WJkmFCV)
 
 It will point to the files in `C:\Movies`
 
