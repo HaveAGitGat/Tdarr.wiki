@@ -4,7 +4,7 @@
 Open up as terminal and install the following package:
 `npm install -g node-windows`
 
-Then open up a terminal in in the 'bundle' folder (where main.js is located) and run:
+Then open up a terminal in in the 'Tdarr/bundle' package folder (where main.js is located) and run:
 
 `npm link node-windows`
 
