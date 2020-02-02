@@ -28,6 +28,9 @@ Place the files next to main.js in 'Tdarr/bundle' folder.
 To add the service, open a terminal in that folder and run:
 `node ServiceAdd.js`
 
+For example, on Windows, a Tdarr service will be created:
+![Service](https://i.imgur.com/uyFDiWj.png)
+
 To remove the service, open a terminal in that folder and run:
 `node ServiceRemove.js`
 
