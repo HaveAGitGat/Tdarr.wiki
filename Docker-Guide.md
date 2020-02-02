@@ -1,5 +1,8 @@
 
 Let's take a look at the default docker run command:
+(If on Windows replace the \ at the end of each line with ^)
+
+
 
      docker run -ti \
     -v /media:/home/Tdarr/Media \
