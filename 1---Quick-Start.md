@@ -1,4 +1,4 @@
-_Please note: This quick start assumes you've already installed the server application.  If you haven't installed it yet, please see the installation instructions [here](https://github.com/HaveAGitGat/Tdarr/wiki/Installation)._
+_Please note: This quick start assumes you've already installed the server application.  If you haven't installed it yet, please see the installation instructions [here](https://github.com/HaveAGitGat/Tdarr/wiki/2---Installation)._
 
 ## Set up your Libraries
 1. Add a new Library on the Libraries tab
