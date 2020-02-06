@@ -1,4 +1,4 @@
-#Using pm2:
+# Using pm2:
 
 Download the pm2 config file and place it next to main.js in the 'Tdarr/Bundle' folder:
 https://github.com/HaveAGitGat/Tdarr/blob/master/ecosystem.config.js
@@ -17,7 +17,7 @@ Logs are stored inside `.pm2\logs` inside your home folder.
 
 
 
-Other method:
+# Other method:
 ## Step 1
 
 ### Windows:
