@@ -10,7 +10,7 @@ There are 2 Docker containers:
 
 ###  tdarr_aio:
 
-Please use the [tdarr.io Docker config tool](http://tdarr.io/tools)if you need help configuring the Docker run command.
+Please use the [tdarr.io Docker config tool](http://tdarr.io/tools) if you need help configuring the Docker run command.
  
  1. Pull the Tdarr Docker image:
 
