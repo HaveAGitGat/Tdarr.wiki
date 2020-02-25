@@ -144,7 +144,7 @@ Download and install NodeJS 8: https://nodejs.org/dist/latest-v8.x/
 
 Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
-Extract zip, open an ADMINISTRATOR cmd terminal in the 'bundle' folder and run the following:
+Extract zip, open an ADMINISTRATOR **cmd** terminal in the 'bundle' folder and run the following:
 
     set MONGO_URL=mongodb://localhost:27017/Tdarr
     set PORT=8265
