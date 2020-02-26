@@ -1,7 +1,7 @@
 # Using pm2:
 
 Download the pm2 config file and place it next to main.js in the 'Tdarr/Bundle' folder:
-https://github.com/HaveAGitGat/Tdarr/blob/master/ecosystem.config.js
+https://raw.githubusercontent.com/HaveAGitGat/Tdarr/master/ecosystem.config.js
 
 Open a terminal in 'Tdarr/Bundle' and install pm2:
 `npm install pm2 -g`
