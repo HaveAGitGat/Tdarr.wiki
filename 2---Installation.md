@@ -149,7 +149,7 @@ Extract zip, open an ADMINISTRATOR **cmd** terminal in the 'bundle' folder and r
     set MONGO_URL=mongodb://localhost:27017/Tdarr
     set PORT=8265
     set ROOT_URL=http://localhost/
-    node main.js
+    node --max_old_space_size=8152 main.js
 
 Visit localhost:8265 in a web browser to use the application
 
@@ -180,7 +180,7 @@ Then open a terminal in the 'bundle' folder and run the following:
     export MONGO_URL=mongodb://localhost:27017/Tdarr
     export PORT=8265 
     export ROOT_URL=http://localhost/
-    node main.js
+    node --max_old_space_size=8152 main.js
 
 Visit localhost:8265 in a web browser to use the application
 
@@ -208,7 +208,7 @@ Download the relevant Tdarr-Linux zip from https://github.com/HaveAGitGat/Tdarr/
 
 Extract zip, open a terminal in the 'bundle' folder and run the following:
 
-     MONGO_URL=mongodb://localhost:27017/Tdarr PORT=8265 ROOT_URL=http://localhost/ node main.js
+     MONGO_URL=mongodb://localhost:27017/Tdarr PORT=8265 ROOT_URL=http://localhost/ node --max_old_space_size=8152 main.js
 
 Visit localhost:8265 in a web browser to use the application
 
