@@ -36,7 +36,7 @@ Windows:
 
          docker run -ti ^
         -v /media:/home/Tdarr/Media ^
- 	    -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr ^
+        -v C:\Users\HGG\Documents\Tdarr:/home/Tdarr/Documents/Tdarr ^
         -p 8265:8265 ^
         -v TdarrDB:/var/lib/mongodb ^
         haveagitgat/tdarr_aio
