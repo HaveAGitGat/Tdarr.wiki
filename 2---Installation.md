@@ -153,7 +153,7 @@ Extract zip, open an ADMINISTRATOR **cmd** terminal in the 'bundle' folder and r
 
 Visit localhost:8265 in a web browser to use the application
 
-## MacOS)
+## MacOS
 
 Install MongoDB and run as a service as taken from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
 
@@ -181,8 +181,6 @@ Then open a terminal in the 'bundle' folder and run the following:
     node --max_old_space_size=8152 main.js
 
 Visit localhost:8265 in a web browser to use the application
-
-(You may also need to install Git)
 
 ## Linux
 ### Detailed instructions for **Debian 10 (buster)** are here : https://github.com/HaveAGitGat/Tdarr/issues/95#issuecomment-562949868
