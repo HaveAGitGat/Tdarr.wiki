@@ -1,20 +1,13 @@
 ## Docker
 INSTALLATION - (Docker -- Easiest method):
 
-
-
-There are 2 Docker containers:
-
-    tdarr_aio - all-in-one Ubuntu image with MongoDB inside and hardware transcoding. 
-    tdarr - Alpine image with MongoDB needed separately (no hardware transcoding yet).
-
-###  tdarr_aio:
+    'tdarr' container -  Ubuntu image with MongoDB inside and hardware transcoding (NVENC and QSV)
 
 Please use the [tdarr.io Docker config tool](http://tdarr.io/tools) if you need help configuring the Docker run command.
  
  1. Pull the Tdarr Docker image:
 
-        docker pull haveagitgat/tdarr_aio
+        docker pull haveagitgat/tdarr
         
 2. Create a TdarrDB docker volume (recommended) else skip this step and replace 'TdarrDB' in the step below with any folder on your host machine where you want the MongoDB data to be kept.
 
@@ -30,7 +23,7 @@ Linux/macOS:
         -p 8265:8265 \
         -v TdarrDB:/var/lib/mongodb \
         -v /etc/localtime:/etc/localtime:ro \
-        haveagitgat/tdarr_aio
+        haveagitgat/tdarr
 
 Windows:
 
@@ -39,7 +32,7 @@ Windows:
         -v C:\Users\HGG\Documents\Tdarr:/home/Tdarr/Documents/Tdarr ^
         -p 8265:8265 ^
         -v TdarrDB:/var/lib/mongodb ^
-        haveagitgat/tdarr_aio
+        haveagitgat/tdarr
 
 -ti : interactive terminal
 
@@ -50,9 +43,9 @@ Optional env variables:
 
 Docker Compose Example
 
-      tdarr_aio:
-        image: haveagitgat/tdarr_aio
-        container_name: tdarr_aio
+      tdarr:
+        image: haveagitgat/tdarr
+        container_name: tdarr
         ports:
           -  8265:8265
         environment:
@@ -65,60 +58,6 @@ Docker Compose Example
           - /your/media/folder:/home/Tdarr/media
           - /your/transcodecache/folder:/home/Tdarr/cache
           - /etc/localtime:/etc/localtime:ro
-
-### tdarr:
-1. Pull and run the MongoDB Docker container:
-
-        docker pull mongo
-        
-        docker run -p 27017-27019:27017-27019 \
-          -v data:/data/db \
-          mongo:latest
-
-2. Pull the Tdarr Docker image:
-
-       docker pull haveagitgat/tdarr
-  
-3. Run the container (change the '8265' on the left to your preferred port and add required volumes)
-
-       docker run -ti \
-        -v /media:/home/Tdarr/Media \
-        -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
-        -p 8265:8265 \
-        -e "MONGO_URL=mongodb://localhost:27017/Tdarr" \
-        -v /etc/localtime:/etc/localtime:ro \
-         haveagitgat/tdarr
-
-Optional env variables:
-
-       -e "BASE=/URL_base_path"
-       -e "DATA=/tdarr_documents_folder_inside_container"
-                
-Visit localhost:8265 in a web browser to use the application
-
-Docker Compose Example
-
-     mongo:
-        image: mongo:latest
-        container_name: "mongo"
-        hostname: mongo
-        ports:
-         -  27017-27019:27017-27019    
-        environment:
-          - MONGO_DATA_DIR=/data/db
-
-      tdarr:
-        image: haveagitgat/tdarr
-        container_name: tdarr
-        ports:
-          -  8265:8265
-        environment:
-        - "MONGO_URL=mongodb://localhost:27017/Tdarr"
-        volumes:
-          - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
-          - /your/media/folder:/home/Tdarr/media
-          - /your/transcodecache/folder:/home/Tdarr/cache
-
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
