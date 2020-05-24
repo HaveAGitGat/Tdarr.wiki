@@ -54,7 +54,7 @@ Docker Compose Example
           - PGID=100
         volumes:
           - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
-          - /your/tdarr/db/folder:/var/lib/mongodb
+          - /your/tdarr/data/folder/db:/var/lib/mongodb
           - /your/media/folder:/home/Tdarr/media
           - /your/transcodecache/folder:/home/Tdarr/cache
           - /etc/localtime:/etc/localtime:ro
