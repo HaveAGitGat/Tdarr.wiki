@@ -16,7 +16,7 @@ _Please Note: Both scanning options result in all new files being added to both 
 ### Transcoding
 
 In the library transcode settings, you can either use plugins or manually set to transcode either video files or audio files.  
-* For in depth information on using and creating Tdarr plugins please see the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/Plugins)
+* For in depth information on using and creating Tdarr plugins please see the plugins page [here](https://github.com/HaveAGitGat/Tdarr/wiki/4---Plugins)
 * For in depth information on HandBrake presets, please see the official documentation [here.](https://handbrake.fr/docs/en/latest/technical/official-presets.html)
 
 #### Plugin Stacking
