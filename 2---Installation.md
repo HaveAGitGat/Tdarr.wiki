@@ -3,7 +3,9 @@ INSTALLATION - (Docker -- Easiest method):
 
     'tdarr' container -  Ubuntu image with MongoDB inside and hardware transcoding (NVENC and QSV)
 
-Please use the [tdarr.io Docker config tool](http://tdarr.io/tools) if you need help configuring the Docker run command.
+Please use the [tdarr.io Docker config tool](http://tdarr.io/tools) if you need help configuring the Docker run command. If you are new to Docker, have a look at:
+https://github.com/HaveAGitGat/Tdarr/wiki/2.1-Docker-Guide
+
  
  1. Pull the Tdarr Docker image:
 
