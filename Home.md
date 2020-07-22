@@ -11,7 +11,7 @@ Part 4: Plugins -
 
 Part 5: Workers - https://streamable.com/hyem6l
 
-patreon.com/Tdarr
+https://patreon.com/Tdarr
 
 
 
