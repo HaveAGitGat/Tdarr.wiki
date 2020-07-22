@@ -3,7 +3,13 @@ Tdarr video tutorial mini-series (In progress):
 
 Part 1: Overview - https://streamable.com/f8bnni
 
+Part 2: Setup -
+
 Part 3: Libraries - https://streamable.com/2aw3fe
+
+Part 4: Plugins -
+
+Part 5: Workers -
 
 patreon.com/Tdarr
 
