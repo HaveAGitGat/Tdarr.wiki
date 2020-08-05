@@ -16,9 +16,34 @@ https://patreon.com/Tdarr
 
 
 ## Docker
-INSTALLATION - (Docker -- Easiest method):
 
-    'tdarr' container -  Ubuntu image with MongoDB inside and hardware transcoding (NVENC and QSV)
+Containers:
+
+For Patreon supporters (early features/bug fixes) https://www.patreon.com/Tdarr
+
+    haveagitgat/tdarr:pro_nightly
+    haveagitgat/tdarr:pro_latest
+    haveagitgat/tdarr:pro_x.xxx
+
+Free containers (several versions behind Pro)
+
+    haveagitgat/tdarr:latest
+    haveagitgat/tdarr:x.xxx
+    haveagitgat/tdarr_aio:latest
+    haveagitgat/tdarr_aio:x.xxx
+
+The `tdarr` and `tdarr_aio` free containers are the exact same as of v1.1091 (24th May 2020). They both have:
+
+    Ubuntu image with MongoDB inside and hardware transcoding (NVENC and QSV)
+
+It is preferred you use `tdarr` instead of `tdarr_aio`
+
+
+
+
+
+
+### INSTALLATION - (Docker -- Easiest method):
 
 Please use the [tdarr.io Docker config tool](http://tdarr.io/tools) if you need help configuring the Docker run command. If you are new to Docker, have a look at:
 https://github.com/HaveAGitGat/Tdarr/wiki/2.1-Docker-Guide
