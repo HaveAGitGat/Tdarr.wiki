@@ -60,21 +60,36 @@ https://github.com/HaveAGitGat/Tdarr/wiki/2.1-Docker-Guide
 Linux/macOS:
          
          docker run -ti \
-        -v /media:/home/Tdarr/Media \
- 	    -v /home/user/Documents/Tdarr:/home/Tdarr/Documents/Tdarr \
-        -p 8265:8265 \
-        -v TdarrDB:/var/lib/mongodb \
-        -v /etc/localtime:/etc/localtime:ro \
-        haveagitgat/tdarr
+             -v /media/drive/Movies:/home/Tdarr/Media/Movies \
+             -v /appdata/:/home/Tdarr/Documents/Tdarr \
+             -v /appdata/TdarrDB:/var/lib/mongodb \
+             -p 8265:8265 \
+             -e "TZ=Europe/London" \
+             --network="bridge" \
+             -e PUID=1000 \
+             -e PGID=1000 \
+             -e "NVIDIA_DRIVER_CAPABILITIES=all" \
+             -e "NVIDIA_VISIBLE_DEVICES=all" \
+             --gpus=all \
+             --device=/dev/dri:/dev/dri  \
+             --rm \
+             --name=tdarr \
+             haveagitgat/tdarr:pro_nightly
 
 Windows:
 
          docker run -ti ^
-        -v /media:/home/Tdarr/Media ^
-        -v C:\Users\user\Documents\Tdarr:/home/Tdarr/Documents/Tdarr ^
-        -p 8265:8265 ^
-        -v TdarrDB:/var/lib/mongodb ^
-        haveagitgat/tdarr
+             -v C:\Users\username\Desktop\Movies:/home/Tdarr/Media/Movies ^
+             -v C:\Users\username\Desktop\tdarr:/home/Tdarr/Documents/Tdarr ^
+             -v C:\Users\username\Desktop\tdarr\TdarrDB:/var/lib/mongodb ^
+             -p 8265:8265 ^
+             -e "TZ=Europe/London" ^
+             --network="bridge" ^
+             -e PUID=1000 ^
+             -e PGID=1000 ^
+             --rm ^
+             --name=tdarr ^
+             haveagitgat/tdarr
 
 -ti : interactive terminal
 
