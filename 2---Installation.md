@@ -12,6 +12,14 @@ Part 4: Plugins -
 
 Part 5: Workers - https://streamable.com/hyem6l
 
+‎‎
+‎
+ 
+ 
+ 
+ 
+ 
+
 
 ## Docker
 
@@ -34,7 +42,13 @@ The `tdarr` and `tdarr_aio` free containers are the exact same as of v1.1091 (24
 
     Ubuntu image with MongoDB inside and hardware transcoding (NVENC and QSV)
 
-It is preferred you use `tdarr` instead of `tdarr_aio`
+`tdarr` used to be an Alpine image with a MongoDB container needed separately. It is preferred you use `tdarr` instead of `tdarr_aio`
+
+
+
+
+
+
 
 
 
@@ -76,7 +90,7 @@ Linux/macOS:
              --name=tdarr \
              haveagitgat/tdarr:pro_nightly
 
-Windows:
+Windows (No GPU transcoding with NVENC/QSV):
 
          docker run -ti ^
              -v C:\Users\username\Desktop\Movies:/home/Tdarr/Media/Movies ^
@@ -91,11 +105,12 @@ Windows:
              --name=tdarr ^
              haveagitgat/tdarr
 
--ti : interactive terminal
 
 Optional env variables:
 
        -e "DATA=/tdarr_documents_folder_inside_container"
+       -e "HandBrakePath=/path/to/your/own/HandBrakeBinary"
+       -e "FFmpegPath=/path/to/your/own/FFmpegBinary"
 
 
 Docker Compose Example
@@ -132,6 +147,13 @@ Specifically the following three variables are required in your docker config:
 ![](https://coding.fribbtastic.net/wp-content/uploads/2019/11/unRAIDSettings-1.png)
 
 
+
+
+
+
+
+
+
 ## Windows
 
 Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
@@ -148,6 +170,13 @@ Extract zip, open an ADMINISTRATOR **cmd** terminal in the 'bundle' folder and r
     node --max_old_space_size=8152 main.js
 
 Visit localhost:8265 in a web browser to use the application
+
+
+
+
+
+
+
 
 ## MacOS
 
