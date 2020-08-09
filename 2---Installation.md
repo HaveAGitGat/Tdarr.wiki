@@ -234,13 +234,10 @@ Visit localhost:8265 in a web browser to use the application
 
 Setting Base URL:
 
-Change Options tab Base URL:
-
-`/tdarr`
-
-Add the docker variable ROOT_URL
+Add the env variable ROOT_URL and Base
 
 `-e 'ROOT_URL'='http://localhost/tdarr'`
+`-e BASE=/tdarr`
 
 Example proxy pass in nginx config:
 
