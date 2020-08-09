@@ -234,7 +234,7 @@ Visit localhost:8265 in a web browser to use the application
 
 Setting Base URL:
 
-Add the env variable ROOT_URL and Base
+Add the env variable ROOT_URL and BASE
 
     -e 'ROOT_URL'='http://localhost/tdarr'
     -e BASE=/tdarr
