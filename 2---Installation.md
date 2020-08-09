@@ -236,9 +236,8 @@ Setting Base URL:
 
 Add the env variable ROOT_URL and Base
 
-`-e 'ROOT_URL'='http://localhost/tdarr'`
-
-`-e BASE=/tdarr`
+    -e 'ROOT_URL'='http://localhost/tdarr'
+    -e BASE=/tdarr
 
 Example proxy pass in nginx config:
 
