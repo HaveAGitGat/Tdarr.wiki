@@ -82,7 +82,7 @@ Linux/macOS:
              --name=tdarr \
              --log-opt max-size=10m \
              --log-opt max-file=5 \
-          haveagitgat/tdarr:pro_nightly
+          haveagitgat/tdarr
 
 Windows (No GPU transcoding with NVENC/QSV):
 
