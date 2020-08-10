@@ -80,7 +80,9 @@ Linux/macOS:
              --device=/dev/dri:/dev/dri  \
              --rm \
              --name=tdarr \
-             haveagitgat/tdarr:pro_nightly
+             --log-opt max-size=10m \
+             --log-opt max-file=5 \
+          haveagitgat/tdarr:pro_nightly
 
 Windows (No GPU transcoding with NVENC/QSV):
 
@@ -95,6 +97,8 @@ Windows (No GPU transcoding with NVENC/QSV):
              -e PGID=1000 ^
              --rm ^
              --name=tdarr ^
+             --log-opt max-size=10m ^ 
+             --log-opt max-file=5 ^
              haveagitgat/tdarr
 
 
