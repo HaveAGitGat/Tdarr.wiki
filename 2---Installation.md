@@ -122,10 +122,9 @@ Docker Compose Example
           - PGID=100
         volumes:
           - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
-          - /your/tdarr/data/folder/db:/var/lib/mongodb
-          - /your/media/folder:/home/Tdarr/media
-          - /your/transcodecache/folder:/home/Tdarr/cache
-          - /etc/localtime:/etc/localtime:ro
+          - /media/drive/Movies:/home/Tdarr/Media/Movies
+          - /appdata/:/home/Tdarr/Documents/Tdarr
+          - /appdata/TdarrDB:/var/lib/mongodb
 
 ## Unraid
 For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
