@@ -126,10 +126,6 @@ Docker Compose Example
           - /appdata/TdarrDB:/var/lib/mongodb
 
 ## Unraid
-For unRAID please see the following screenshots for the MongoDB and Tdarr container configs:
-![](https://camo.githubusercontent.com/9fc7d2cfe3b7e3edfe7a9585ac6f9ea394be84c5/68747470733a2f2f692e696d6775722e636f6d2f716e50395968492e706e67)
-
-![](https://camo.githubusercontent.com/f43dd7661bcea11f09e8df5a29f1fd8dc4352e69/68747470733a2f2f692e696d6775722e636f6d2f3757465530414a2e706e67)
 
 Enabling hardware transcoding/nvenc with tdarr:
 
@@ -137,8 +133,6 @@ Specifically the following three variables are required in your docker config:
 * Extra Parameters = --runtime=nvidia
 * NVIDIA_VISIBLE_DEVICES = GPU-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 * NVIDIA_DRIVER_CAPABILITIES = all
-
-![](https://coding.fribbtastic.net/wp-content/uploads/2019/11/unRAIDSettings-1.png)
 
 
 
