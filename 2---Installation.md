@@ -121,7 +121,6 @@ Docker Compose Example
           - PUID=99
           - PGID=100
         volumes:
-          - /your/tdarr/data/folder:/home/Tdarr/Documents/Tdarr
           - /media/drive/Movies:/home/Tdarr/Media/Movies
           - /appdata/:/home/Tdarr/Documents/Tdarr
           - /appdata/TdarrDB:/var/lib/mongodb
