@@ -84,7 +84,7 @@ Linux/macOS:
              --log-opt max-file=5 \
           haveagitgat/tdarr
 
-Windows (No GPU transcoding with NVENC/QSV):
+Windows (No GPU transcoding with NVENC/QSV) (Don't use UNC paths):
 
          docker run -ti ^
              -v C:\Users\username\Desktop\Movies:/home/Tdarr/Media/Movies ^
