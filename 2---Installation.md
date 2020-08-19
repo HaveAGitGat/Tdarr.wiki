@@ -67,6 +67,7 @@ Linux/macOS:
          
          docker run -ti \
              -v /media/drive/Movies:/home/Tdarr/Media/Movies \
+             -v /transcode/cache:/temp \
              -v /appdata/:/home/Tdarr/Documents/Tdarr \
              -v /appdata/TdarrDB:/var/lib/mongodb \
              -p 8265:8265 \
@@ -78,8 +79,6 @@ Linux/macOS:
              -e "NVIDIA_VISIBLE_DEVICES=all" \
              --gpus=all \
              --device=/dev/dri:/dev/dri  \
-             --rm \
-             --name=tdarr \
              --log-opt max-size=10m \
              --log-opt max-file=5 \
           haveagitgat/tdarr
@@ -88,6 +87,7 @@ Windows (No GPU transcoding with NVENC/QSV) (Don't use UNC paths):
 
          docker run -ti ^
              -v C:\Users\username\Desktop\Movies:/home/Tdarr/Media/Movies ^
+             -v C:\Users\username\Desktop\transcode\cache:/temp ^
              -v C:\Users\username\Desktop\tdarr:/home/Tdarr/Documents/Tdarr ^
              -v C:\Users\username\Desktop\tdarr\TdarrDB:/var/lib/mongodb ^
              -p 8265:8265 ^
@@ -95,8 +95,6 @@ Windows (No GPU transcoding with NVENC/QSV) (Don't use UNC paths):
              --network="bridge" ^
              -e PUID=1000 ^
              -e PGID=1000 ^
-             --rm ^
-             --name=tdarr ^
              --log-opt max-size=10m ^ 
              --log-opt max-file=5 ^
              haveagitgat/tdarr
