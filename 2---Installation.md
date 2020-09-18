@@ -144,7 +144,7 @@ Specifically the following three variables are required in your docker config:
 
 Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
 
-Download and install NodeJS 8.16.1: https://nodejs.org/download/release/v8.16.1/
+Download and install NodeJS 12.18.2: https://nodejs.org/download/release/v8.16.1/
 
 Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
@@ -173,7 +173,7 @@ Install MongoDB and run as a service as taken from https://docs.mongodb.com/manu
      brew install mongodb-community@4.2
      brew services start mongodb-community@4.2
 
-Download and install NodeJS 8.16.1: https://nodejs.org/download/release/v8.16.1/
+Download and install NodeJS 12.18.2: https://nodejs.org/download/release/v12.18.2/
 
 Install HandBrakeCLI using the following command in a terminal:
 
@@ -203,7 +203,7 @@ Install MongoDB and run as a service
     sudo apt install -y mongodb-server 
     sudo service mongodb start
 
-Download and install NodeJS 8.16.1: https://nodejs.org/download/release/v8.16.1/
+Download and install NodeJS 12.18.2: https://nodejs.org/download/release/v12.18.2/
 
 Install HandBrakeCLI using the following 3 commands in a terminal:
 
