@@ -144,7 +144,7 @@ Specifically the following three variables are required in your docker config:
 
 Download MongoDB from the server tab (https://www.mongodb.com/download-center/community) and install
 
-Download and install NodeJS 12.18.2: https://nodejs.org/download/release/v8.16.1/
+Download and install NodeJS 12.18.2: https://nodejs.org/download/release/v12.18.2/
 
 Download the relevant Tdarr-Windows zip from https://github.com/HaveAGitGat/Tdarr/releases
 
